@@ -1,2 +1,5 @@
 *.zip
 .DS_Store
+
+# Claude Code per-user permissions (may contain secrets)
+.claude/settings.local.json
