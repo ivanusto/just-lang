@@ -2,9 +2,9 @@
 Contributors: ivanusto
 Tags: multilingual, hreflang, language, translation, language switcher
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,6 +67,9 @@ Add it with the `just_lang_catalog` filter: `$catalog['ca'] = array( 'Català', 
 The settings are removed. The language and group stored on each post are kept, so reinstalling restores everything.
 
 == Changelog ==
+
+= 1.0.1 =
+* Tested up to WordPress 7.2: html lang, hreflang with x-default, og:locale with Omni Webmaster & SEO Suite, per-language site names, the Language Switcher block and shortcode, and the REST settings all behave as in 7.1. No code changes.
 
 = 1.0.0 =
 * First public release: per-post language and translation group, html lang, hreflang with x-default, og:locale, per-language site name in titles, settings screen, Language Switcher block and shortcode, browser-side auto-detection.

@@ -3,7 +3,7 @@
  * Plugin Name:       Just Lang
  * Plugin URI:        https://github.com/ivanusto/just-lang
  * Description:       Lightweight multilingual signals for hand-built pages: per-page language and translation group, html lang, hreflang, og:locale, localized site name in titles, a language switcher and cache-friendly language auto-detection. No URL rewriting, no extra tables.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Ivan Lin
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'JUST_LANG_VERSION', '1.0.0' );
+define( 'JUST_LANG_VERSION', '1.0.1' );
 define( 'JUST_LANG_FILE', __FILE__ );
 define( 'JUST_LANG_DIR', plugin_dir_path( __FILE__ ) );
 define( 'JUST_LANG_META', '_just_lang' );
